@@ -1,0 +1,877 @@
+
+/* =========================================
+   TURKANA HORIZONS
+   Professional Tourism Website
+========================================= */
+
+/* 1. GOOGLE FONTS */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap');
+
+
+/* 2. ROOT VARIABLES */
+:root {
+    --gold: #c99a3b;
+    --gold-light: #e2bd70;
+
+    --turquoise: #168c91;
+    --turquoise-dark: #096b70;
+
+    --dark: #29251e;
+    --brown: #59432d;
+
+    --cream: #faf6ed;
+    --white: #ffffff;
+
+    --text: #55534d;
+    --light-gray: #eeeeea;
+
+    --shadow: 0 8px 25px rgba(0, 0, 0, 0.09);
+}
+
+
+/* 3. GENERAL RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--white);
+    color: var(--dark);
+    line-height: 1.7;
+}
+
+img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+button,
+input,
+textarea,
+select {
+    font-family: inherit;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.section {
+    padding: 90px 0;
+}
+
+
+/* 4. HEADER */
+.header {
+    width: 100%;
+    background: var(--white);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+.navbar {
+    width: 90%;
+    max-width: 1300px;
+    min-height: 80px;
+    margin: auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+/* LOGO */
+.logo {
+    font-size: 23px;
+    font-weight: 800;
+    color: var(--dark);
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: var(--turquoise);
+}
+
+
+/* NAVIGATION LINKS */
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.nav-links a {
+    color: var(--dark);
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--turquoise);
+}
+
+
+/* MOBILE MENU BUTTON */
+.menu-toggle {
+    display: none;
+    border: none;
+    background: var(--turquoise);
+    color: white;
+    font-size: 25px;
+    padding: 5px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+/* 5. HERO SECTION */
+.hero {
+    min-height: 650px;
+
+    background:
+        linear-gradient(
+            rgba(20, 28, 24, 0.55),
+            rgba(20, 28, 24, 0.65)
+        ),
+        url("images/lake-turkana.jpg");
+
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+    padding: 70px 20px;
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+.hero-subtitle {
+    color: var(--gold-light);
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(40px, 6vw, 72px);
+    line-height: 1.2;
+    margin-bottom: 22px;
+}
+
+.hero h1 span {
+    color: var(--gold-light);
+}
+
+.hero-content > p:not(.hero-subtitle) {
+    font-size: 17px;
+    color: #f1f1f1;
+    max-width: 680px;
+    margin: auto;
+    margin-bottom: 30px;
+}
+
+
+/* HERO BUTTONS */
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 25px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.primary-btn {
+    background: var(--gold);
+    color: var(--dark);
+}
+
+.primary-btn:hover {
+    background: var(--gold-light);
+    transform: translateY(-3px);
+}
+
+.secondary-btn {
+    background: transparent;
+    color: white;
+    border: 2px solid white;
+}
+
+.secondary-btn:hover {
+    background: white;
+    color: var(--dark);
+}
+
+
+/* 6. SECTION HEADINGS */
+.section-label {
+    color: var(--turquoise);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 4vw, 43px);
+    line-height: 1.25;
+    margin-bottom: 20px;
+}
+
+.section h2 span {
+    color: var(--turquoise);
+}
+
+.section-description {
+    max-width: 750px;
+    margin-bottom: 35px;
+    color: var(--text);
+    font-size: 16px;
+}
+
+
+/* 7. WELCOME SECTION */
+.welcome {
+    background: var(--cream);
+    text-align: center;
+}
+
+.welcome .container {
+    max-width: 900px;
+}
+
+.welcome p:not(.section-label) {
+    color: var(--text);
+    font-size: 16px;
+}
+
+
+/* 8. DESTINATIONS SECTION */
+.destinations {
+    background: var(--white);
+}
+
+.destination-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.destination-card {
+    background: var(--white);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: 0.4s;
+}
+
+.destination-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.14);
+}
+
+.destination-card img {
+    height: 220px;
+    transition: 0.5s;
+}
+
+.destination-card:hover img {
+    transform: scale(1.05);
+}
+
+.card-content {
+    padding: 22px;
+}
+
+.card-content h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    color: var(--brown);
+    margin-bottom: 10px;
+}
+
+.card-content p {
+    color: var(--text);
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.card-content a {
+    color: var(--turquoise);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.card-content a:hover {
+    color: var(--gold);
+}
+
+
+/* 9. TURKANA CULTURE SECTION */
+.culture {
+    background: var(--cream);
+}
+
+.culture-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+    align-items: center;
+    margin-top: 40px;
+}
+
+.culture-image {
+    height: 550px;
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+}
+
+.culture-image img {
+    height: 100%;
+    transition: 0.5s;
+}
+
+.culture-image:hover img {
+    transform: scale(1.04);
+}
+
+.culture-text h3 {
+    color: var(--brown);
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    margin: 20px 0 8px;
+}
+
+.culture-text p {
+    color: var(--text);
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+
+/* CULTURE HIGHLIGHTS */
+.culture-highlights {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 55px;
+}
+
+.culture-card {
+    background: var(--white);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: 0.3s;
+}
+
+.culture-card:hover {
+    transform: translateY(-6px);
+}
+
+.culture-card img {
+    height: 230px;
+}
+
+.culture-card h3 {
+    color: var(--brown);
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    padding: 15px 18px 5px;
+}
+
+.culture-card p {
+    color: var(--text);
+    font-size: 14px;
+    padding: 0 18px 20px;
+}
+
+
+/* 10. ACTIVITIES SECTION */
+.activities {
+    background: var(--white);
+}
+
+.activity-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.activity-card {
+    display: flex;
+    flex-direction: column;
+    background: var(--cream);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: 0.3s;
+}
+
+.activity-card:hover {
+    transform: translateY(-5px);
+}
+
+.activity-card img {
+    height: 280px;
+}
+
+.activity-content {
+    padding: 24px;
+}
+
+.activity-content h3 {
+    color: var(--brown);
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+.activity-content p {
+    color: var(--text);
+    font-size: 14px;
+}
+
+.travel-note {
+    margin-top: 25px;
+    color: var(--text);
+    font-size: 13px;
+}
+
+
+/* 11. ABOUT SECTION */
+.about {
+    background: var(--cream);
+}
+
+.about-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px;
+    align-items: center;
+}
+
+.about-image {
+    height: 500px;
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+}
+
+.about-image img {
+    height: 100%;
+    transition: 0.5s;
+}
+
+.about-image:hover img {
+    transform: scale(1.04);
+}
+
+.about-text p:not(.section-label) {
+    color: var(--text);
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.about-text .btn {
+    margin-top: 15px;
+}
+
+
+/* 12. CONTACT SECTION */
+.contact {
+    background: var(--white);
+    padding: 90px 0;
+    text-align: center;
+}
+
+.contact .container {
+    max-width: 1100px;
+    margin: auto;
+}
+
+.contact .section-description {
+    max-width: 700px;
+    margin: 0 auto 40px;
+    color: var(--text);
+}
+
+
+/* CENTER THE CONTACT FORM */
+.contact-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+}
+
+
+/* CONTACT FORM DESIGN */
+.contact-form {
+    width: 100%;
+    max-width: 750px;
+    padding: 45px;
+    background: var(--cream);
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+    text-align: left;
+}
+
+.contact-form h3 {
+    color: var(--brown);
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.contact-form label {
+    display: block;
+    font-weight: 700;
+    font-size: 14px;
+    color: var(--dark);
+    margin-bottom: 7px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ddd5c7;
+    border-radius: 5px;
+    background: white;
+    margin-bottom: 20px;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: var(--turquoise);
+    box-shadow: 0 0 0 3px rgba(22, 140, 145, 0.12);
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form button {
+    width: 100%;
+    padding: 15px;
+    margin-top: 5px;
+    font-size: 16px;
+}
+
+.contact-form small {
+    display: block;
+    color: var(--text);
+    font-size: 12px;
+    text-align: center;
+    margin-top: 15px;
+    line-height: 1.6;
+}
+
+#formMessage {
+    margin-top: 12px;
+    color: var(--turquoise-dark);
+    font-size: 14px;
+    text-align: center;
+}
+
+
+/* 13. FOOTER */
+.footer {
+    background: var(--dark);
+    color: white;
+    padding: 65px 0 0;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 45px;
+    padding-bottom: 45px;
+}
+
+.footer-about h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.footer-about h2 span {
+    color: var(--gold-light);
+}
+
+.footer-about p {
+    color: #ccc5b9;
+    font-size: 14px;
+    max-width: 350px;
+}
+
+.footer-links h3 {
+    color: var(--gold-light);
+    font-size: 17px;
+    margin-bottom: 15px;
+}
+
+.footer-links a {
+    display: block;
+    color: #dedbd4;
+    font-size: 14px;
+    margin-bottom: 10px;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: var(--gold-light);
+    padding-left: 5px;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+    color: #ccc5b9;
+    font-size: 13px;
+}
+
+
+/* 14. RESPONSIVE DESIGN - TABLETS */
+@media (max-width: 1000px) {
+
+    .destination-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .culture-content,
+    .about-container {
+        gap: 30px;
+    }
+
+    .culture-image,
+    .about-image {
+        height: 420px;
+    }
+
+}
+
+
+/* 15. RESPONSIVE DESIGN - MOBILE */
+@media (max-width: 768px) {
+
+    .section {
+        padding: 65px 0;
+    }
+
+    .navbar {
+        min-height: 70px;
+    }
+
+    .logo {
+        font-size: 19px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+
+        display: none;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0;
+
+        background: var(--white);
+        padding: 15px 5%;
+        box-shadow: var(--shadow);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links li {
+        width: 100%;
+    }
+
+    .nav-links a {
+        display: block;
+        width: 100%;
+        padding: 12px 0;
+        border-bottom: 1px solid var(--light-gray);
+    }
+
+    .hero {
+        min-height: 560px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .hero-content > p:not(.hero-subtitle) {
+        font-size: 15px;
+    }
+
+    .culture-content,
+    .about-container {
+        grid-template-columns: 1fr;
+    }
+
+    .culture-image,
+    .about-image {
+        height: 350px;
+    }
+
+    .culture-highlights {
+        grid-template-columns: 1fr;
+    }
+
+    .activity-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .destination-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .destination-card img {
+        height: 250px;
+    }
+
+    .activity-card img {
+        height: 230px;
+    }
+
+    .contact-form {
+        padding: 30px 22px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+    }
+
+    .footer-about {
+        grid-column: 1 / -1;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+
+}
+
+
+/* 16. SMALL MOBILE SCREENS */
+@media (max-width: 480px) {
+
+    .container {
+        width: 92%;
+    }
+
+    .hero {
+        min-height: 520px;
+        padding: 50px 15px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero-subtitle {
+        font-size: 12px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+        max-width: 260px;
+    }
+
+    .section h2 {
+        font-size: 29px;
+    }
+
+    .culture-image,
+    .about-image {
+        height: 280px;
+    }
+
+    .contact-form {
+        padding: 25px 18px;
+    }
+
+    .contact-form h3 {
+        font-size: 23px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-about {
+        grid-column: auto;
+    }
+
+}
