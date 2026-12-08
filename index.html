@@ -1,629 +1,420 @@
-
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover Turkana with Turkana Horizons. Explore Lake Turkana, local culture, traditions, destinations and adventures.">
+  <title>Turkana Horizons | Where Culture Meets Adventure</title>
 
-    <meta name="description" content="Discover Turkana with Turkana Horizons. Explore Lake Turkana, local culture, traditions, destinations and adventures.">
+  <!-- Connect CSS -->
+  <link rel="stylesheet" href="style.css">
 
-    <title>Turkana Horizons | Where Culture Meets Adventure</title>
-
-    <!-- Connect CSS -->
-    <link rel="stylesheet" href="style.css">
-
-    <!-- Connect JavaScript -->
-    <script src="script.js" defer></script>
+  <!-- Connect JavaScript -->
+  <script src="script.js" defer></script>
 </head>
 
 <body>
 
-    <!-- ================= HEADER & NAVIGATION ================= -->
-    <header class="header" id="home">
-        <nav class="navbar">
-            <a href="#home" class="logo">
-                TURKANA <span>HORIZONS</span>
-            </a>
+  <!-- ================= HEADER & NAVIGATION ================= -->
+  <header class="header" id="home">
+    <nav class="navbar">
+      <a href="#home" class="logo">
+        TURKANA <span>HORIZONS</span>
+      </a>
 
-            <button class="menu-toggle"
-                    id="menuToggle"
-                    aria-label="Open navigation"
-                    aria-expanded="false">
-                ☰
-            </button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+        ☰
+      </button>
 
-            <ul class="nav-links" id="navLinks">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#destinations">Destinations</a></li>
-                <li><a href="#culture">Culture</a></li>
-                <li><a href="#activities">Activities</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#destinations">Destinations</a></li>
+        <li><a href="#culture">Culture</a></li>
+        <li><a href="#activities">Activities</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
 
+  <!-- ================= HOME / HERO SECTION ================= -->
+  <section class="hero">
+    <div class="hero-content">
+      <p class="hero-subtitle">
+        WELCOME TO TURKANA
+      </p>
 
-    <!-- ================= HOME / HERO SECTION ================= -->
-    <section class="hero">
-        <div class="hero-content">
+      <h1>
+        Discover the Beauty of <span>Turkana</span>
+      </h1>
 
-            <p class="hero-subtitle">
-                WELCOME TO TURKANA
-            </p>
+      <p>
+        Where culture meets adventure. Explore breathtaking landscapes,
+        discover rich traditions and experience the beauty of Northern Kenya.
+      </p>
 
-            <h1>
-                Discover the Beauty of
-                <span>Turkana</span>
-            </h1>
+      <div class="hero-buttons">
+        <a href="#destinations" class="btn primary-btn">
+          Explore Destinations
+        </a>
 
+        <a href="#culture" class="btn secondary-btn">
+          Discover Our Culture
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= INTRODUCTION ================= -->
+  <section class="welcome section">
+    <div class="container">
+      <p class="section-label">WELCOME TO TURKANA HORIZONS</p>
+      <h2>
+        Experience the <span>Spirit of Turkana</span>
+      </h2>
+      <p>
+        Turkana is a remarkable destination in Northern Kenya, known for its
+        beautiful landscapes, Lake Turkana, unique cultural heritage and
+        welcoming communities. From the shores of the Jade Sea to the open
+        desert landscapes, Turkana offers visitors an opportunity to discover
+        nature, culture and adventure. Turkana Horizons invites you to explore
+        this special destination and experience its beauty.
+      </p>
+    </div>
+  </section>
+
+  <!-- ================= DESTINATIONS SECTION ================= -->
+  <section class="destinations section" id="destinations">
+    <div class="container">
+      <p class="section-label">EXPLORE TURKANA</p>
+      <h2>Beautiful Places to <span>Discover</span></h2>
+      <p class="section-description">
+        Discover some of the remarkable destinations that make Turkana special.
+      </p>
+
+      <div class="destination-grid">
+
+        <!-- Lake Turkana -->
+        <article class="destination-card">
+          <img src="Images/lake-turkana.jpg" alt="Beautiful view of Lake Turkana">
+          <div class="card-content">
+            <h3>Lake Turkana</h3>
             <p>
-                Where culture meets adventure. Explore breathtaking
-                landscapes, discover rich traditions and experience
-                the beauty of Northern Kenya.
+              Known as the Jade Sea, Lake Turkana is famous for its striking
+              blue-green waters, volcanic landscapes and beautiful scenery.
             </p>
+            <a href="#activities">Discover more →</a>
+          </div>
+        </article>
 
-            <div class="hero-buttons">
-                <a href="#destinations" class="btn primary-btn">
-                    Explore Destinations
-                </a>
-
-                <a href="#culture" class="btn secondary-btn">
-                    Discover Our Culture
-                </a>
-            </div>
-
-        </div>
-    </section>
-
-
-    <!-- ================= INTRODUCTION ================= -->
-    <section class="welcome section">
-        <div class="container">
-
-            <p class="section-label">WELCOME TO TURKANA HORIZONS</p>
-
-            <h2>
-                Experience the <span>Spirit of Turkana</span>
-            </h2>
-
+        <!-- Eliye Springs -->
+        <article class="destination-card">
+          <img src="Images/eliye-springs.jpg" alt="Eliye Springs and its lakeside landscape">
+          <div class="card-content">
+            <h3>Eliye Springs</h3>
             <p>
-                Turkana is a remarkable destination in Northern Kenya,
-                known for its beautiful landscapes, Lake Turkana,
-                unique cultural heritage and welcoming communities.
-
-                From the shores of the Jade Sea to the open desert
-                landscapes, Turkana offers visitors an opportunity
-                to discover nature, culture and adventure.
-
-                Turkana Horizons invites you to explore this special
-                destination and experience its beauty.
+              A lakeside destination where visitors can enjoy the peaceful
+              surroundings and beautiful views of Lake Turkana.
             </p>
-
-        </div>
-    </section>
-
-
-    <!-- ================= DESTINATIONS SECTION ================= -->
-    <section class="destinations section" id="destinations">
-
-        <div class="container">
-
-            <p class="section-label">EXPLORE TURKANA</p>
-
-            <h2>Beautiful Places to <span>Discover</span></h2>
-
-            <p class="section-description">
-                Discover some of the remarkable destinations
-                that make Turkana special.
-            </p>
-
-            <div class="destination-grid">
-
-                <!-- Lake Turkana -->
-                <article class="destination-card">
-
-                    <img src="images/lake-turkana.jpg"
-                         alt="Beautiful view of Lake Turkana">
-
-                    <div class="card-content">
-                        <h3>Lake Turkana</h3>
-
-                        <p>
-                            Known as the Jade Sea, Lake Turkana is famous
-                            for its striking blue-green waters, volcanic
-                            landscapes and beautiful scenery.
-                        </p>
-
-                        <a href="#activities">Discover more →</a>
-                    </div>
-
-                </article>
-
-
-                <!-- Eliye Springs -->
-                <article class="destination-card">
-
-                    <img src="images/eliye-springs.jpg"
-                         alt="Eliye Springs and its lakeside landscape">
-
-                    <div class="card-content">
-                        <h3>Eliye Springs</h3>
-
-                        <p>
-                            A lakeside destination where visitors can
-                            enjoy the peaceful surroundings and
-                            beautiful views of Lake Turkana.
-                        </p>
-
-                        <a href="#activities">Discover more →</a>
-                    </div>
-
-                </article>
-
-
-                <!-- Central Island -->
-                <article class="destination-card">
-
-                    <img src="images/central-island.jpg"
-                         alt="Volcanic landscape of Central Island">
-
-                    <div class="card-content">
-                        <h3>Central Island</h3>
-
-                        <p>
-                            An island in Lake Turkana with a fascinating
-                            volcanic landscape, crater lakes and
-                            remarkable natural features.
-                        </p>
-
-                        <a href="#activities">Discover more →</a>
-                    </div>
-
-                </article>
-
-
-                <!-- Loiyangalani -->
-                <article class="destination-card">
-
-                    <img src="images/namorutunga.jpg"
-                         alt="Landscape around Loiyangalani">
-
-                    <div class="card-content">
-                        <h3>Namorutunga</h3>
-
-                        <p>
-                            Explore a lakeside town associated with
-                            the cultural diversity and heritage of
-                            communities around Lake Turkana.
-                        </p>
-
-                        <a href="#culture">Discover more →</a>
-                    </div>
-
-                </article>
-
-            </div>
-
-        </div>
-    </section>
-
-
-    <!-- ================= TURKANA CULTURE SECTION ================= -->
-    <section class="culture section" id="culture">
-
-        <div class="container">
-
-            <p class="section-label">OUR HERITAGE</p>
-
-            <h2>Discover the Rich <span>Turkana Culture</span></h2>
-
-            <p class="section-description">
-                Culture is an important part of Turkana's identity.
-                Discover traditions, creativity, community life
-                and the heritage of the Turkana people.
-            </p>
-
-
-            <div class="culture-content">
-
-                <div class="culture-image">
-                    <img src="images/turkana-culture.jpg"
-                         alt="Turkana cultural heritage and traditional attire">
-                </div>
-
-
-                <div class="culture-text">
-
-                    <h3>A Heritage Worth Discovering</h3>
-
-                    <p>
-                        The Turkana people have a rich cultural heritage
-                        shaped by their history, environment,
-                        knowledge and community traditions.
-
-                        Their cultural identity can be experienced
-                        through traditional clothing, beadwork,
-                        music, dance, storytelling and everyday
-                        community life.
-                    </p>
-
-                    <h3>Traditional Clothing and Beadwork</h3>
-
-                    <p>
-                        Traditional clothing and colourful beadwork
-                        are important expressions of cultural identity.
-                        Beaded necklaces, bracelets and other ornaments
-                        are crafted with creativity and care.
-
-                        These designs can carry cultural meaning
-                        and reflect personal style, identity and
-                        community traditions.
-                    </p>
-
-                    <h3>Music, Dance and Storytelling</h3>
-
-                    <p>
-                        Music, dance and storytelling are ways through
-                        which knowledge, experiences and traditions
-                        are shared across generations.
-
-                        Cultural performances provide opportunities
-                        to celebrate community identity and preserve
-                        important traditions.
-                    </p>
-
-                    <h3>Food and Community Life</h3>
-
-                    <p>
-                        Food and hospitality are part of everyday
-                        community life. Traditional foods and ways
-                        of preparing meals reflect local knowledge,
-                        available resources and family traditions.
-
-                        Visitors can learn about these practices
-                        respectfully through community-led experiences.
-                    </p>
-
-                    <h3>Pastoral Heritage</h3>
-
-                    <p>
-                        Livestock keeping has traditionally played
-                        an important role in many Turkana households.
-                        Livestock can contribute to livelihoods,
-                        food, social relationships and cultural life.
-
-                        This heritage reflects knowledge of living
-                        in an arid environment.
-                    </p>
-
-                </div>
-
-            </div>
-
-
-            <div class="culture-highlights">
-
-                <div class="culture-card">
-                    <img src="images/turkana-crafts.jpg"
-                         alt="Traditional beadwork and crafts">
-                    <h3>Beadwork and Crafts</h3>
-                    <p>
-                        Discover handmade crafts, colourful beadwork
-                        and creative skills.
-                    </p>
-                </div>
-
-                <div class="culture-card">
-                    <img src="images/turkana-dance.jpg"
-                         alt="Traditional cultural dance">
-                    <h3>Traditional Dance</h3>
-                    <p>
-                        Learn about music, dance and celebrations
-                        that bring communities together.
-                    </p>
-                </div>
-
-                <div class="culture-card">
-                    <img src="images/turkana-community.jpg"
-                         alt="Turkana community life">
-                    <h3>Community Heritage</h3>
-                    <p>
-                        Discover local knowledge, hospitality
-                        and traditions passed between generations.
-                    </p>
-                </div>
-
-            </div>
-
-        </div>
-    </section>
-
-
-    <!-- ================= ACTIVITIES & ADVENTURES ================= -->
-    <section class="activities section" id="activities">
-
-        <div class="container">
-
-            <p class="section-label">EXPLORE AND EXPERIENCE</p>
-
-            <h2>Activities and <span>Adventures</span></h2>
-
-            <p class="section-description">
-                Make your visit memorable by exploring the natural
-                beauty, culture and outdoor experiences of Turkana.
-            </p>
-
-
-            <div class="activity-grid">
-
-                <!-- Lake Exploration -->
-                <article class="activity-card">
-
-                    <img src="images/lake-turkana.jpg"
-                         alt="Lake Turkana and its beautiful landscape">
-
-                    <div class="activity-content">
-                        <h3>Lake Exploration</h3>
-
-                        <p>
-                            Discover the beauty of Lake Turkana,
-                            enjoy scenic views and learn about
-                            the lake's importance to surrounding
-                            communities.
-                        </p>
-                    </div>
-
-                </article>
-
-
-                <!-- Cultural Experiences -->
-                <article class="activity-card">
-
-                    <img src="images/turkana-crafts.jpg"
-                         alt="Turkana traditional crafts">
-
-                    <div class="activity-content">
-                        <h3>Cultural Experiences</h3>
-
-                        <p>
-                            Learn about local traditions, handmade
-                            crafts, cultural performances and
-                            community heritage through respectful,
-                            locally guided visits.
-                        </p>
-                    </div>
-
-                </article>
-
-
-                <!-- Nature and Photography -->
-                <article class="activity-card">
-
-                    <img src="images/turkana-sunset.jpg"
-                         alt="Sunset over the Turkana landscape">
-
-                    <div class="activity-content">
-                        <h3>Nature and Photography</h3>
-
-                        <p>
-                            Capture beautiful landscapes, sunsets,
-                            volcanic scenery and memorable moments
-                            across Turkana.
-                        </p>
-                    </div>
-
-                </article>
-
-
-                <!-- Outdoor Adventure -->
-                <article class="activity-card">
-
-                    <img src="images/turkana-adventure.jpg"
-                         alt="Outdoor adventure in Turkana">
-
-                    <div class="activity-content">
-                        <h3>Outdoor Adventures</h3>
-
-                        <p>
-                            Explore the region's natural surroundings
-                            through suitable outdoor activities
-                            with local guidance and proper preparation.
-                        </p>
-                    </div>
-
-                </article>
-
-            </div>
-
-            <p class="travel-note">
-                Please arrange activities with qualified local guides
-                and check access, weather, safety and conservation
-                requirements before travelling.
-            </p>
-
-        </div>
-    </section>
-
-
-    <!-- ================= ABOUT TURKANA HORIZONS ================= -->
-    <section class="about section" id="about">
-
-        <div class="container about-container">
-
-            <div class="about-image">
-                <img src="images/about-turkana.jpg"
-                     alt="Beautiful Turkana landscape">
-            </div>
-
-
-            <div class="about-text">
-
-                <p class="section-label">ABOUT US</p>
-
-                <h2>About <span>Turkana Horizons</span></h2>
-
-                <p>
-                    Turkana Horizons is a tourism website created
-                    to showcase the beauty, culture and attractions
-                    of Turkana County in Northern Kenya.
-                </p>
-
-                <p>
-                    Our goal is to introduce visitors to the
-                    remarkable landscapes of the region, celebrate
-                    the cultural heritage of local communities
-                    and encourage responsible tourism.
-                </p>
-
-                <p>
-                    Through information, photographs and travel
-                    inspiration, we hope to help people discover
-                    Turkana and appreciate what makes it unique.
-                </p>
-
-                <p>
-                    We believe that tourism can create opportunities
-                    to share culture, support local experiences
-                    and promote appreciation of natural heritage.
-                </p>
-
-                <a href="#contact" class="btn primary-btn">
-                    Get in Touch
-                </a>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ================= CONTACT US SECTION ================= -->
-    <section class="contact section" id="contact">
-
-        <div class="container">
-
-            <p class="section-label">WE WOULD LOVE TO HEAR FROM YOU</p>
-
-            <h2>Contact <span>Turkana Horizons</span></h2>
-
-            <p class="section-description">
-                Have a question about Turkana, its destinations,
-                culture or travel experiences? Send us a message.
-            </p>
-
-
-            <div class="contact-container">
-
-                <!-- Contact Form -->
-                <form class="contact-form" id="contactForm">
-
-                    <h3>Send Us a Message</h3>
-
-                    <label for="name">Your Name</label>
-                    <input type="text"
-                           id="name"
-                           name="name"
-                           placeholder="Enter your name"
-                           required>
-
-
-                    <label for="email">Email Address</label>
-                    <input type="email"
-                           id="email"
-                           name="email"
-                           placeholder="Enter your email"
-                           required>
-
-
-                    <label for="subject">Subject</label>
-                    <input type="text"
-                           id="subject"
-                           name="subject"
-                           placeholder="What is your enquiry about?"
-                           required>
-
-
-                    <label for="message">Your Message</label>
-                    <textarea id="message"
-                              name="message"
-                              rows="6"
-                              placeholder="Write your message here..."
-                              required></textarea>
-
-
-                    <button type="submit" class="btn primary-btn">
-                        Send Message
-                    </button>
-
-                    <p id="formMessage" aria-live="polite"></p>
-
-
-                </form>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ================= FOOTER ================= -->
-    <footer class="footer">
-
-        <div class="container footer-container">
-
-            <div class="footer-about">
-
-                <h2>TURKANA <span>HORIZONS</span></h2>
-
-                <p>
-                    Where Culture Meets Adventure.
-                    Discover the beauty and heritage of Turkana.
-                </p>
-
-            </div>
-
-
-            <div class="footer-links">
-
-                <h3>Quick Links</h3>
-
-                <a href="#home">Home</a>
-                <a href="#destinations">Destinations</a>
-                <a href="#culture">Culture</a>
-                <a href="#activities">Activities</a>
-                <a href="#about">About</a>
-                <a href="#contact">Contact</a>
-
-            </div>
-
-
-            <div class="footer-links">
-
-                <h3>Explore</h3>
-
-                <a href="#destinations">Lake Turkana</a>
-                <a href="#destinations">Eliye Springs</a>
-                <a href="#destinations">Central Island</a>
-                <a href="#destinations">Namorutunga</a>
-
-            </div>
-
-        </div>
-
-
-        <div class="footer-bottom">
+            <a href="#activities">Discover more →</a>
+          </div>
+        </article>
+
+        <!-- Central Island -->
+        <article class="destination-card">
+          <img src="Images/central-island.jpg" alt="Volcanic landscape of Central Island">
+          <div class="card-content">
+            <h3>Central Island</h3>
             <p>
-                &copy; <span id="year"></span>
-                Turkana Horizons. All Rights Reserved.
+              An island in Lake Turkana with a fascinating volcanic landscape,
+              crater lakes and remarkable natural features.
             </p>
+            <a href="#activities">Discover more →</a>
+          </div>
+        </article>
 
-            <p>Where Culture Meets Adventure.</p>
+        <!-- Loiyangalani -->
+        <article class="destination-card">
+          <img src="Images/namorutunga.jpg" alt="Landscape around Loiyangalani">
+          <div class="card-content">
+            <h3>Namorutunga</h3>
+            <p>
+              Explore a lakeside town associated with the cultural diversity and
+              heritage of communities around Lake Turkana.
+            </p>
+            <a href="#culture">Discover more →</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TURKANA CULTURE SECTION ================= -->
+  <section class="culture section" id="culture">
+    <div class="container">
+      <p class="section-label">OUR HERITAGE</p>
+      <h2>Discover the Rich <span>Turkana Culture</span></h2>
+      <p class="section-description">
+        Culture is an important part of Turkana's identity. Discover traditions,
+        creativity, community life and the heritage of the Turkana people.
+      </p>
+
+      <div class="culture-content">
+        <div class="culture-image">
+          <img src="Images/turkana-culture.jpg" alt="Turkana cultural heritage and traditional attire">
         </div>
 
-    </footer>
+        <div class="culture-text">
+          <h3>A Heritage Worth Discovering</h3>
+          <p>
+            The Turkana people have a rich cultural heritage shaped by their
+            history, environment, knowledge and community traditions. Their
+            cultural identity can be experienced through traditional clothing,
+            beadwork, music, dance, storytelling and everyday community life.
+          </p>
+
+          <h3>Traditional Clothing and Beadwork</h3>
+          <p>
+            Traditional clothing and colourful beadwork are important expressions
+            of cultural identity. Beaded necklaces, bracelets and other ornaments
+            are crafted with creativity and care. These designs can carry
+            cultural meaning and reflect personal style, identity and community
+            traditions.
+          </p>
+
+          <h3>Music, Dance and Storytelling</h3>
+          <p>
+            Music, dance and storytelling are ways through which knowledge,
+            experiences and traditions are shared across generations. Cultural
+            performances provide opportunities to celebrate community identity
+            and preserve important traditions.
+          </p>
+
+          <h3>Food and Community Life</h3>
+          <p>
+            Food and hospitality are part of everyday community life. Traditional
+            foods and ways of preparing meals reflect local knowledge, available
+            resources and family traditions. Visitors can learn about these
+            practices respectfully through community-led experiences.
+          </p>
+
+          <h3>Pastoral Heritage</h3>
+          <p>
+            Livestock keeping has traditionally played an important role in many
+            Turkana households. Livestock can contribute to livelihoods, food,
+            social relationships and cultural life. This heritage reflects
+            knowledge of living in an arid environment.
+          </p>
+        </div>
+      </div>
+
+      <div class="culture-highlights">
+        <div class="culture-card">
+          <img src="Images/turkana-crafts.jpg" alt="Traditional beadwork and crafts">
+          <h3>Beadwork and Crafts</h3>
+          <p>
+            Discover handmade crafts, colourful beadwork and creative skills.
+          </p>
+        </div>
+
+        <div class="culture-card">
+          <img src="Images/turkana-dance.jpg" alt="Traditional cultural dance">
+          <h3>Traditional Dance</h3>
+          <p>
+            Learn about music, dance and celebrations that bring communities together.
+          </p>
+        </div>
+
+        <div class="culture-card">
+          <img src="Images/turkana-community.jpg" alt="Turkana community life">
+          <h3>Community Heritage</h3>
+          <p>
+            Discover local knowledge, hospitality and traditions passed between generations.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ACTIVITIES & ADVENTURES ================= -->
+  <section class="activities section" id="activities">
+    <div class="container">
+      <p class="section-label">EXPLORE AND EXPERIENCE</p>
+      <h2>Activities and <span>Adventures</span></h2>
+      <p class="section-description">
+        Make your visit memorable by exploring the natural beauty, culture and
+        outdoor experiences of Turkana.
+      </p>
+
+      <div class="activity-grid">
+
+        <!-- Lake Exploration -->
+        <article class="activity-card">
+          <img src="Images/lake-turkana.jpg" alt="Lake Turkana and its beautiful landscape">
+          <div class="activity-content">
+            <h3>Lake Exploration</h3>
+            <p>
+              Discover the beauty of Lake Turkana, enjoy scenic views and learn
+              about the lake's importance to surrounding communities.
+            </p>
+          </div>
+        </article>
+
+        <!-- Cultural Experiences -->
+        <article class="activity-card">
+          <img src="Images/turkana-crafts.jpg" alt="Turkana traditional crafts">
+          <div class="activity-content">
+            <h3>Cultural Experiences</h3>
+            <p>
+              Learn about local traditions, handmade crafts, cultural
+              performances and community heritage through respectful, locally
+              guided visits.
+            </p>
+          </div>
+        </article>
+
+        <!-- Nature and Photography -->
+        <article class="activity-card">
+          <img src="Images/turkana-sunset.jpg" alt="Sunset over the Turkana landscape">
+          <div class="activity-content">
+            <h3>Nature and Photography</h3>
+            <p>
+              Capture beautiful landscapes, sunsets, volcanic scenery and
+              memorable moments across Turkana.
+            </p>
+          </div>
+        </article>
+
+        <!-- Outdoor Adventure -->
+        <article class="activity-card">
+          <img src="Images/turkana-adventure.jpg" alt="Outdoor adventure in Turkana">
+          <div class="activity-content">
+            <h3>Outdoor Adventures</h3>
+            <p>
+              Explore the region's natural surroundings through suitable outdoor
+              activities with local guidance and proper preparation.
+            </p>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="travel-note">
+        Please arrange activities with qualified local guides and check access,
+        weather, safety and conservation requirements before travelling.
+      </p>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT TURKANA HORIZONS ================= -->
+  <section class="about section" id="about">
+    <div class="container about-container">
+      <div class="about-image">
+        <img src="Images/about-turkana.jpg" alt="Beautiful Turkana landscape">
+      </div>
+
+      <div class="about-text">
+        <p class="section-label">ABOUT US</p>
+        <h2>About <span>Turkana Horizons</span></h2>
+        <p>
+          Turkana Horizons is a tourism website created to showcase the beauty,
+          culture and attractions of Turkana County in Northern Kenya.
+        </p>
+        <p>
+          Our goal is to introduce visitors to the remarkable landscapes of the
+          region, celebrate the cultural heritage of local communities and
+          encourage responsible tourism.
+        </p>
+        <p>
+          Through information, photographs and travel inspiration, we hope to
+          help people discover Turkana and appreciate what makes it unique.
+        </p>
+        <p>
+          We believe that tourism can create opportunities to share culture,
+          support local experiences and promote appreciation of natural heritage.
+        </p>
+        <a href="#contact" class="btn primary-btn">
+          Get in Touch
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT US SECTION ================= -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <p class="section-label">WE WOULD LOVE TO HEAR FROM YOU</p>
+      <h2>Contact <span>Turkana Horizons</span></h2>
+      <p class="section-description">
+        Have a question about Turkana, its destinations, culture or travel
+        experiences? Send us a message.
+      </p>
+
+      <div class="contact-container">
+        <!-- Contact Form -->
+        <form class="contact-form" id="contactForm">
+          <h3>Send Us a Message</h3>
+
+          <label for="name">Your Name</label>
+          <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" name="subject" placeholder="What is your enquiry about?" required>
+
+          <label for="message">Your Message</label>
+          <textarea id="message" name="message" rows="6" placeholder="Write your message here..." required></textarea>
+
+          <button type="submit" class="btn primary-btn">
+            Send Message
+          </button>
+
+          <p id="formMessage" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-about">
+        <h2>TURKANA <span>HORIZONS</span></h2>
+        <p>
+          Where Culture Meets Adventure. Discover the beauty and heritage of Turkana.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <h3>Quick Links</h3>
+        <a href="#home">Home</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#culture">Culture</a>
+        <a href="#activities">Activities</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="footer-links">
+        <h3>Explore</h3>
+        <a href="#destinations">Lake Turkana</a>
+        <a href="#destinations">Eliye Springs</a>
+        <a href="#destinations">Central Island</a>
+        <a href="#destinations">Namorutunga</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>
+        &copy; <span id="year"></span> Turkana Horizons. All Rights Reserved.
+      </p>
+      <p>Where Culture Meets Adventure.</p>
+    </div>
+  </footer>
 
 </body>
 </html>
